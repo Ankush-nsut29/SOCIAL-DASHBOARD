@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ankush's Social Dashboard</title>
+    <link rel="stylesheet" href="css.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">ANKUSH MARWAHA</div>
+    </nav>
+
+    <div class="container">
+      <header class="profile-header">
+        <img src="profile.jpeg" alt="Ankush Profile" class="profile-pic" />
+        <h1>Connect With Me</h1>
+        <p>Developer | Content Creator | Problem Solver</p>
+      </header>
+
+      <div class="stats-grid">
+        
+        <div class="card youtube">
+          <i class="fa-brands fa-youtube icon"></i>
+          <h2>YouTube</h2>
+          <div class="stat-group">
+            <div>
+              <div class="number" id="yt-subs" data-target="0">0</div>
+              <p>Subscribers</p>
+            </div>
+            <div>
+              <div class="number" id="yt-views" data-target="0">0</div>
+              <p>Total Views</p>
+            </div>
+          </div>
+          <a
+            href="https://www.youtube.com/@AKIZHERE0909"
+            target="_blank"
+            class="link-btn"
+            >Watch Now</a
+          >
+        </div>
+
+        <div class="card linkedin">
+          <i class="fa-brands fa-linkedin icon"></i>
+          <h2>LinkedIn</h2>
+          <div class="number" id="li-conn" data-target="0">0</div>
+          <p>Connections</p>
+          <a
+            href="https://www.linkedin.com/in/ankush-marwaha-855ab3371"
+            target="_blank"
+            class="link-btn"
+            >Connect</a
+          >
+        </div>
+
+        <div class="card twitter">
+          <i class="fa-brands fa-x-twitter icon"></i>
+          <h2>Twitter / X</h2>
+          <div class="number" id="tw-foll" data-target="0">0</div>
+          <p>Followers</p>
+          <a href="https://x.com/Akizok1212" target="_blank" class="link-btn"
+            >Visit Profile</a
+          >
+        </div>
+
+        <div class="card leetcode">
+          <i class="fa-solid fa-code icon"></i>
+          <h2>LeetCode</h2>
+          <div class="number" id="leetcode-total" data-target="0">0</div>
+          <p>Problems Solved</p>
+          <p id="leetcode-breakdown" style="font-size: 0.9rem; color: #888; margin-top: -5px">
+            Loading live stats...
+          </p>
+          <a
+            href="https://leetcode.com/u/Ankush_Marwaha/"
+            target="_blank"
+            class="link-btn"
+            >View Code</a
+          >
+        </div>
+        
+        <div class="contact-section">
+          <h2>Send me a Message</h2>
+          <form id="contactForm">
+            <input type="text" id="name" placeholder="Name" required />
+            <input type="email" id="email" placeholder="Email" required />
+            <textarea
+              id="message"
+              placeholder="Message"
+              rows="5"
+              required
+            ></textarea>
+            <button type="submit" class="link-btn">Send Message</button>
+          </form>
+          <p id="status-message"></p>
+        </div>
+        
+      </div>
+    </div>
+    <script src="java.js"></script>
+  </body>
+</html>
